@@ -1,4 +1,6 @@
 # @agentseo/mcp-server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agentseo-dev-agentseo-clients-dde40c6b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-agentseo-dev-agentseo-clients-dde40c6b)
+
 
 The official Model Context Protocol (MCP) server for AgentSEO. Exposes SEO tools to Claude Desktop, Cursor, and other MCP clients.
 
